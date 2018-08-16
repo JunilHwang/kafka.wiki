@@ -11,4 +11,4 @@ key1:value1
 key2:value2
 key3:value3
 ```
-[참고링크](http://bigdatums.net/2017/05/21/send-key-value-messages-kafka-console-producer/)
+[참고링크 : SENDING KEY VALUE MESSAGES WITH THE KAFKA CONSOLE PRODUCER](http://bigdatums.net/2017/05/21/send-key-value-messages-kafka-console-producer/)
